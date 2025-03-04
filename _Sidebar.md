@@ -1,21 +1,19 @@
 - **📖 README**
-  - [🌐 Visão Geral](/README.md)
-  - [🚀 Funcionalidades](/README.md#funcionalidades)
-  - [🛠 Como Usar](/README.md#como-usar)
-  - [📂 Estrutura do Projeto](/README.md#estrutura-do-projeto)
+  - [🌐 Visão Geral](https://github.com/quietbytesilence/listacircularlinkada/wiki#wiki-do-projeto-lista-circular-simplesmente-encadeada-n%C3%A3o-ordenada)
+  - [🚀 Funcionalidades](https://github.com/quietbytesilence/listacircularlinkada/wiki#funcionalidades)
 
 - **📚 Wiki**
   - [🌐 Visão Geral da Wiki](/wiki)
-  - [📄 Arquivo: listas_feitas_com_listas.py](/wiki/Arquivo:-listas_feitas_com_listas.py)
-  - [📄 Arquivo: Script.py](/wiki/Arquivo:-Script.py)
-  - [🔍 Comparação entre os Arquivos](/wiki/Comparação-entre-os-Arquivos)
+  - [📄 Arquivo: listas_feitas_com_listas.py](https://github.com/quietbytesilence/listacircularlinkada/wiki#1-arquivo-listas_feitas_com_listaspy)
+  - [📄 Arquivo: Script.py](https://github.com/quietbytesilence/listacircularlinkada/wiki#2-arquivo-scriptpy)
+  - [🔍 Comparação entre os Arquivos](https://github.com/quietbytesilence/listacircularlinkada/wiki#compara%C3%A7%C3%A3o-entre-os-dois-arquivos)
 
 - **🛠 Funcionalidades**
-  - [➕ Adicionar no Início](/wiki/Arquivo:-listas_feitas_com_listas.py#adicionar-no-início)
-  - [➕ Adicionar no Fim](/wiki/Arquivo:-listas_feitas_com_listas.py#adicionar-no-fim)
-  - [➖ Remover Item](/wiki/Arquivo:-listas_feitas_com_listas.py#remover-item)
-  - [🧹 Esvaziar Lista](/wiki/Arquivo:-listas_feitas_com_listas.py#esvaziar-lista)
-  - [👀 Exibir Lista](/wiki/Arquivo:-listas_feitas_com_listas.py#exibir-lista)
+  - [➕ Adicionar no Início](#adicionar-no-início)
+  - [➕ Adicionar no Fim](#adicionar-no-fim)
+  - [➖ Remover Item](#remover-item)
+  - [🧹 Esvaziar Lista](#esvaziar-lista)
+  - [👀 Exibir Lista](#exibir-lista)
 
 - **🔗 Links Úteis**
   - [📌 Issues](https://github.com/quietbytesilence/listacircularlinkada//issues)
