@@ -16,8 +16,8 @@
   - [👀 Exibir Lista](#exibir-lista)
 
 - **🔗 Links Úteis**
-  - [📌 Issues](https://github.com/quietbytesilence/listacircularlinkada//issues)
-  - [🔗 Pull Requests](https://github.com/quietbytesilence/listacircularlinkada//pulls)
+  - [📌 Issues](https://github.com/quietbytesilence/listacircularlinkada/issues)
+  - [🔗 Pull Requests](https://github.com/quietbytesilence/listacircularlinkada/pulls)
   - [📜 Licença](https://github.com/quietbytesilence/listacircularlinkada/blob/main/LICENSE)
 
 - **📂 Estrutura do Projeto**
